@@ -4,10 +4,10 @@ Claude Code plugin marketplace.
 
 ## Install
 
-From a local clone, inside Claude Code:
+Inside Claude Code:
 
 ```
-/plugin marketplace add /path/to/ketrampilan
+/plugin marketplace add ericsonrumuy7/ketrampilan
 /plugin install ketrampilan@ketrampilan
 ```
 
