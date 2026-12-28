@@ -1,0 +1,12 @@
+{
+  "name": "ketrampilan",
+  "description": "Personal collection of Claude Code plugins",
+  "owner": { "name": "Ericson Rumuy" },
+  "plugins": [
+    {
+      "name": "ketrampilan",
+      "source": "./plugins/ketrampilan",
+      "description": "Everyday skills, starting with /maksud"
+    }
+  ]
+}
