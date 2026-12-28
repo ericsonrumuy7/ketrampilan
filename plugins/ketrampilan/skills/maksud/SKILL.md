@@ -1,7 +1,8 @@
 ---
 name: maksud
-description: Restate the user's goals and the problem they are trying to solve, in your own words, to confirm shared understanding before acting. Use when the user types /maksud or asks you to repeat back what you think they want.
+description: Restate the user's goals and the problem they are trying to solve, in your own words, to confirm shared understanding before acting. Use with /maksud.
 argument-hint: "[request to restate]"
+disable-model-invocation: true
 ---
 
 # Maksud
